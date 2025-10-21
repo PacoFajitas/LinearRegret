@@ -1,0 +1,1 @@
+#estimatePrice(mileage) = θ0 + (θ1 ∗ mileage)
